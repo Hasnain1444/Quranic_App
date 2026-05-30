@@ -1,0 +1,140 @@
+{
+  "lessons": [
+    {
+      "id": 1,
+      "title": "Lesson 1 - Common Quranic Words",
+      "words": [
+        {
+          "id": 1,
+          "arabic": "عَلَى",
+          "english": "ʿalā",
+          "soundFile": "ala.mp3",
+          "description": "Upon / On"
+        },
+        {
+          "id": 2,
+          "arabic": "أَعْطَى",
+          "english": "aʿṭā",
+          "soundFile": "aata.mp3",
+          "description": "He gave"
+        },
+        {
+          "id": 3,
+          "arabic": "هُدَى",
+          "english": "hudā",
+          "soundFile": "huda.mp3",
+          "description": "Guidance"
+        },
+        {
+          "id": 4,
+          "arabic": "دُنْيَا",
+          "english": "dunyā",
+          "soundFile": "dunya.mp3",
+          "description": "Worldly life / This world"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Lesson 2 - Short Quranic Words",
+      "words": [
+        {
+          "id": 1,
+          "arabic": "تَقْوَى",
+          "english": "taqwā",
+          "soundFile": "taqwa.mp3",
+          "description": "Piety / God-consciousness"
+        },
+        {
+          "id": 2,
+          "arabic": "قُرْبَى",
+          "english": "qurbā",
+          "soundFile": "qurba.mp3",
+          "description": "Nearness / Kinship"
+        },
+        {
+          "id": 3,
+          "arabic": "عُقْبَى",
+          "english": "ʿuqbā",
+          "soundFile": "uqba.mp3",
+          "description": "The Hereafter / Outcome"
+        },
+        {
+          "id": 4,
+          "arabic": "رُؤْيَا",
+          "english": "ruʾyā",
+          "soundFile": "ruya.mp3",
+          "description": "Vision / Dream"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Lesson 3 - Quranic Concepts",
+      "words": [
+        {
+          "id": 1,
+          "arabic": "سَمَاء",
+          "english": "samāʾ",
+          "soundFile": "samaa.mp3",
+          "description": "Sky / Heaven"
+        },
+        {
+          "id": 2,
+          "arabic": "رَحْمَى",
+          "english": "raḥmā",
+          "soundFile": "rahma.mp3",
+          "description": "Mercy / Compassion"
+        },
+        {
+          "id": 3,
+          "arabic": "عَطَاء",
+          "english": "ʿaṭāʾ",
+          "soundFile": "ataa.mp3",
+          "description": "Gift / Grant"
+        },
+        {
+          "id": 4,
+          "arabic": "زَكَى",
+          "english": "zakā",
+          "soundFile": "zaka.mp3",
+          "description": "To purify / Grow"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Lesson 4 - Noble Meanings",
+      "words": [
+        {
+          "id": 1,
+          "arabic": "سُرُورَ",
+          "english": "surūr",
+          "soundFile": "surur.mp3",
+          "description": "Joy / Happiness"
+        },
+        {
+          "id": 2,
+          "arabic": "بُشْرَى",
+          "english": "bushrā",
+          "soundFile": "bushra.mp3",
+          "description": "Good news / Glad tidings"
+        },
+        {
+          "id": 3,
+          "arabic": "نُورَ",
+          "english": "nūr",
+          "soundFile": "noor.mp3",
+          "description": "Light"
+        },
+        {
+          "id": 4,
+          "arabic": "دُعَاء",
+          "english": "duʿāʾ",
+          "soundFile": "dua.mp3",
+          "description": "Supplication / Prayer"
+        }
+      ]
+    }
+  ]
+}

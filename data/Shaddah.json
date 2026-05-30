@@ -1,0 +1,140 @@
+{
+  "lessons": [
+    {
+      "id": 1,
+      "title": "Lesson 1 - Passive Verbs (فُعِلَ Form)",
+      "words": [
+        {
+          "id": 1,
+          "arabic": "فُتِحَ",
+          "english": "futiḥa",
+          "soundFile": "futiha.mp3",
+          "description": "It was opened"
+        },
+        {
+          "id": 2,
+          "arabic": "نُزِّلَ",
+          "english": "nuzzila",
+          "soundFile": "nuzzila.mp3",
+          "description": "It was sent down / revealed"
+        },
+        {
+          "id": 3,
+          "arabic": "قِيلَ",
+          "english": "qīla",
+          "soundFile": "qeela.mp3",
+          "description": "It was said"
+        },
+        {
+          "id": 4,
+          "arabic": "كُتِبَ",
+          "english": "kutiba",
+          "soundFile": "kutiba.mp3",
+          "description": "It was written / prescribed"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Lesson 2 - Active Verbs (فَعَلَ Form)",
+      "words": [
+        {
+          "id": 1,
+          "arabic": "قَرَأَ",
+          "english": "qaraʾa",
+          "soundFile": "qaraa.mp3",
+          "description": "He recited"
+        },
+        {
+          "id": 2,
+          "arabic": "عَلِمَ",
+          "english": "ʿalima",
+          "soundFile": "alima.mp3",
+          "description": "He knew"
+        },
+        {
+          "id": 3,
+          "arabic": "فَتَحَ",
+          "english": "fataḥa",
+          "soundFile": "fataha.mp3",
+          "description": "He opened"
+        },
+        {
+          "id": 4,
+          "arabic": "سَمِعَ",
+          "english": "samiʿa",
+          "soundFile": "sami'a.mp3",
+          "description": "He heard"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Lesson 3 - Emphasized Verbs (فَعَّلَ Form)",
+      "words": [
+        {
+          "id": 1,
+          "arabic": "فَتَّى",
+          "english": "fattā",
+          "soundFile": "fatta.mp3",
+          "description": "He opened repeatedly / intensely"
+        },
+        {
+          "id": 2,
+          "arabic": "نَزَّلَ",
+          "english": "nazzala",
+          "soundFile": "nazzala.mp3",
+          "description": "He sent down gradually"
+        },
+        {
+          "id": 3,
+          "arabic": "عَلَّمَ",
+          "english": "ʿallama",
+          "soundFile": "allama.mp3",
+          "description": "He taught"
+        },
+        {
+          "id": 4,
+          "arabic": "ذَكَّرَ",
+          "english": "dhakkara",
+          "soundFile": "dhakkara.mp3",
+          "description": "He reminded"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Lesson 4 - Derived Passive Forms (فُعِّلَ)",
+      "words": [
+        {
+          "id": 1,
+          "arabic": "عُلِّمَ",
+          "english": "ʿullima",
+          "soundFile": "ullima.mp3",
+          "description": "He was taught"
+        },
+        {
+          "id": 2,
+          "arabic": "ذُكِّرَ",
+          "english": "dhukkira",
+          "soundFile": "dhukkira.mp3",
+          "description": "He was reminded"
+        },
+        {
+          "id": 3,
+          "arabic": "نُفِخَ",
+          "english": "nufiḫa",
+          "soundFile": "nufiha.mp3",
+          "description": "It was blown"
+        },
+        {
+          "id": 4,
+          "arabic": "سُئِلَ",
+          "english": "suʾila",
+          "soundFile": "suila.mp3",
+          "description": "He was asked"
+        }
+      ]
+    }
+  ]
+}

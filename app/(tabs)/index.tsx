@@ -1,75 +1,136 @@
-import { Image } from 'expo-image';
-import { Platform, StyleSheet } from 'react-native';
+import React from 'react';
+import { View, Text, StyleSheet, TouchableOpacity, Image,SafeAreaView } from 'react-native';
+import { useNavigation } from '@react-navigation/native';
 
-import { HelloWave } from '@/components/HelloWave';
-import ParallaxScrollView from '@/components/ParallaxScrollView';
-import { ThemedText } from '@/components/ThemedText';
-import { ThemedView } from '@/components/ThemedView';
+import {useRouter } from 'expo-router';
 
-export default function HomeScreen() {
+const Index: React.FC = () => {
+  const navigation = useNavigation();
+const router = useRouter();
   return (
-    <ParallaxScrollView
-      headerBackgroundColor={{ light: '#A1CEDC', dark: '#1D3D47' }}
-      headerImage={
-        <Image
-          source={require('@/assets/images/partial-react-logo.png')}
-          style={styles.reactLogo}
-        />
-      }>
-      <ThemedView style={styles.titleContainer}>
-        <ThemedText type="title">Welcome!</ThemedText>
-        <HelloWave />
-      </ThemedView>
-      <ThemedView style={styles.stepContainer}>
-        <ThemedText type="subtitle">Step 1: Try it</ThemedText>
-        <ThemedText>
-          Edit <ThemedText type="defaultSemiBold">app/(tabs)/index.tsx</ThemedText> to see changes.
-          Press{' '}
-          <ThemedText type="defaultSemiBold">
-            {Platform.select({
-              ios: 'cmd + d',
-              android: 'cmd + m',
-              web: 'F12',
-            })}
-          </ThemedText>{' '}
-          to open developer tools.
-        </ThemedText>
-      </ThemedView>
-      <ThemedView style={styles.stepContainer}>
-        <ThemedText type="subtitle">Step 2: Explore</ThemedText>
-        <ThemedText>
-          {`Tap the Explore tab to learn more about what's included in this starter app.`}
-        </ThemedText>
-      </ThemedView>
-      <ThemedView style={styles.stepContainer}>
-        <ThemedText type="subtitle">Step 3: Get a fresh start</ThemedText>
-        <ThemedText>
-          {`When you're ready, run `}
-          <ThemedText type="defaultSemiBold">npm run reset-project</ThemedText> to get a fresh{' '}
-          <ThemedText type="defaultSemiBold">app</ThemedText> directory. This will move the current{' '}
-          <ThemedText type="defaultSemiBold">app</ThemedText> to{' '}
-          <ThemedText type="defaultSemiBold">app-example</ThemedText>.
-        </ThemedText>
-      </ThemedView>
-    </ParallaxScrollView>
+  <SafeAreaView style={styles.container}>
+   
+      <Image
+        source={require('@/assets/images/image1.jpg')}
+        resizeMode="cover"
+        
+        style={styles.background}
+      />
+      <View style={styles.textContainer}>
+        <Text style={styles.title}>Quranic Arabic for busy people</Text>
+        <Text style={styles.description}>
+          Learn Arabic via stories from the Quran!{'\n'}Understand the words in their original content.
+        </Text>
+      </View>
+      <View style={styles.dots}>
+        <Text style=
+        {
+          [
+            styles.dot,
+            styles.colordot
+          ]
+        }
+        
+        >•</Text>
+        <Text style={styles.dot}>•</Text>
+        <Text style={styles.dot}>•</Text>
+      </View>
+      <TouchableOpacity style={styles.getStartedButton} onPress={() => router.push("/explore")}>
+        <Text style={styles.getStartedText}>Get Started</Text>
+      </TouchableOpacity>
+    <Text style={styles.loginText}>
+  Do you already have an account?{' '}
+   <Text
+      style={styles.loginLink}
+      onPress={() => router.push('/(signpages)/sign-in')}
+    >
+      Log In
+    </Text>
+</Text>
+  
+  </SafeAreaView>
   );
-}
+};
 
 const styles = StyleSheet.create({
-  titleContainer: {
-    flexDirection: 'row',
+  container: {
+    flex: 1,
+   backgroundColor : "white",
     alignItems: 'center',
-    gap: 8,
+    top : 50
+   
   },
-  stepContainer: {
-    gap: 8,
-    marginBottom: 8,
+  background: {
+    position: 'relative',
+    width: '100%',
+    height: '40%',
+    top: 0,
+    
   },
-  reactLogo: {
-    height: 178,
-    width: 290,
-    bottom: 0,
-    left: 0,
-    position: 'absolute',
+  textContainer: {
+    alignItems: 'center',
+    paddingHorizontal: 20,
+    
   },
-});
+  title: {
+    fontSize: 30,
+    color: '#333333',
+    fontWeight: 'bold',
+    marginTop: 50,
+    marginBottom: 10,
+  },
+  description: {
+    fontSize: 18,
+    marginTop : 10,
+    color: '#666666',
+   
+    lineHeight: 20,
+  },
+  dots: {
+
+    marginTop : 30,
+    flexDirection: 'row',
+    justifyContent: 'center',
+   
+  },
+  dot: {
+    fontSize: 50,
+    color: '#666666',
+    marginHorizontal: 5,
+  },
+  getStartedButton: {
+    backgroundColor: '#f4a261',
+    paddingVertical: 12,
+    paddingHorizontal: 40,
+    borderRadius: 50,
+    alignItems: 'center',
+    justifyContent: 'center',
+    marginBottom: 10,
+    width : "90%",
+    height : 60
+  },
+  getStartedText: {
+    color: '#ffffff',
+    fontSize: 25,
+    fontWeight: 'bold',
+  },
+  loginText: {
+    color: "gray",
+    fontWeight: 'bold',
+    fontSize: 18,
+    textAlign: 'center',
+    marginTop: 15,
+    marginHorizontal : 20,
+
+    
+  },
+  colordot :{
+    color : '#f4a261'
+  } ,
+  loginLink :{
+     color: '#007bff'
+  }
+  });
+    
+
+export default Index;

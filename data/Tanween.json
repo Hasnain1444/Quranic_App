@@ -1,0 +1,35 @@
+{
+  "lessons": [
+    {
+      "id": 1,
+      "title": "Tanween UN",
+      "words": [
+        { "arabic": "بٌ", "english": "bun" },
+        { "arabic": "تٌ", "english": "tun" },
+        { "arabic": "ثٌ", "english": "thun" },
+        { "arabic": "جٌ", "english": "jun" },
+        { "arabic": "حٌ", "english": "hun" }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Tanween AN",
+      "words": [
+        { "arabic": "بً", "english": "ban" },
+        { "arabic": "تً", "english": "tan" },
+        { "arabic": "ثً", "english": "than" },
+        { "arabic": "جً", "english": "jan" }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Tanween IN",
+      "words": [
+        { "arabic": "بٍ", "english": "bin" },
+        { "arabic": "تٍ", "english": "tin" },
+        { "arabic": "ثٍ", "english": "thin" },
+        { "arabic": "جٍ", "english": "jin" }
+      ]
+    }
+  ]
+}

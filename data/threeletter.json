@@ -1,0 +1,72 @@
+{
+  "lessons": [
+    {
+      "id": 1,
+      "title": "Three Letter Lesson 1",
+      "words": [
+        {
+          "id": 1,
+          "arabic": "كَلِمَة",
+          "english": "kalimah",
+          "soundFile": "kalimah.mp3",
+          "description": "Word"
+        },
+        {
+          "id": 2,
+          "arabic": "كِتَاب",
+          "english": "kitaab",
+          "soundFile": "kitaab.mp3",
+          "description": "Book"
+        },
+        {
+          "id": 3,
+          "arabic": "قَلَم",
+          "english": "qalam",
+          "soundFile": "qalam.mp3",
+          "description": "Pen"
+        },
+        {
+          "id": 4,
+          "arabic": "بَيْت",
+          "english": "bayt",
+          "soundFile": "bayt.mp3",
+          "description": "House"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Three Letter Lesson 2",
+      "words": [
+        {
+          "id": 1,
+          "arabic": "سَمَاء",
+          "english": "samaa",
+          "soundFile": "samaa.mp3",
+          "description": "Sky"
+        },
+        {
+          "id": 2,
+          "arabic": "نُور",
+          "english": "noor",
+          "soundFile": "noor.mp3",
+          "description": "Light"
+        },
+        {
+          "id": 3,
+          "arabic": "قَمَر",
+          "english": "qamar",
+          "soundFile": "qamar.mp3",
+          "description": "Moon"
+        },
+        {
+          "id": 4,
+          "arabic": "شَمْس",
+          "english": "shams",
+          "soundFile": "shams.mp3",
+          "description": "Sun"
+        }
+      ]
+    }
+  ]
+}

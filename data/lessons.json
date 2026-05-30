@@ -1,0 +1,280 @@
+{
+  "lessons": [
+    {
+      "id": 1,
+      "title": "Lesson 1",
+      "arabicLetters": "(أ)",
+      "words": [
+        {
+          "id": 1,
+          "arabic": "أ",
+          "english": "a",
+          "soundFile": "alif.mp3",
+          "description": "Alif with Hamza"
+        },
+          {
+          "id": 2,
+          "arabic": "إِ",
+          "english": "i",
+          "soundFile": "i.mp3",
+          "description": "I - like 'i' in 'machine'"
+        },
+        {
+          "id": 3,
+          "arabic": "أُ",
+          "english": "u",
+          "soundFile": "u.mp3",
+          "description": "U - like 'u' in 'blue'"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Lesson 2", 
+      "arabicLetters": "(ب ت ث)",
+      "words": [
+        {
+          "id": 1,
+          "arabic": "ب",
+          "english": "ba",
+          "soundFile": "ba.mp3",
+          "description": "Ba - like 'b' in 'book'"
+        },
+        {
+          "id": 2,
+          "arabic": "ت",
+          "english": "ta",
+          "soundFile": "ta.mp3",
+          "description": "Ta - like 't' in 'table'"
+        },
+        {
+          "id": 3,
+          "arabic": "ث",
+          "english": "tha",
+          "soundFile": "tha.mp3",
+          "description": "Tha - like 'th' in 'think'"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Lesson 3",
+      "arabicLetters": "(ج ح خ)",
+      "words": [
+        {
+          "id": 1,
+          "arabic": "ج",
+          "english": "jim",
+          "soundFile": "jim.mp3",
+          "description": "Jim - like 'j' in 'jump'"
+        },
+        {
+          "id": 2,
+          "arabic": "ح",
+          "english": "ha",
+          "soundFile": "ha.mp3",
+          "description": "Ha - guttural 'h' sound"
+        },
+        {
+          "id": 3,
+          "arabic": "خ",
+          "english": "kha",
+          "soundFile": "kha.mp3",
+          "description": "Kha - like 'ch' in 'Bach'"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Lesson 4",
+      "arabicLetters": "(د ذ)",
+      "words": [
+        {
+          "id": 1,
+          "arabic": "د",
+          "english": "dal",
+          "soundFile": "dal.mp3",
+          "description": "Dal - like 'd' in 'door'"
+        },
+        {
+          "id": 2,
+          "arabic": "ذ",
+          "english": "dhal",
+          "soundFile": "dhal.mp3",
+          "description": "Dhal - like 'th' in 'this'"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Lesson 5",
+      "arabicLetters": "(ر ز)",
+      "words": [
+        {
+          "id": 1,
+          "arabic": "ر",
+          "english": "ra",
+          "soundFile": "ra.mp3",
+          "description": "Ra - like 'r' in 'red'"
+        },
+        {
+          "id": 2,
+          "arabic": "ز",
+          "english": "zay",
+          "soundFile": "zay.mp3",
+          "description": "Zay - like 'z' in 'zebra'"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Lesson 6",
+      "arabicLetters": "(س ش)",
+      "words": [
+        {
+          "id": 1,
+          "arabic": "س",
+          "english": "seen",
+          "soundFile": "seen.mp3",
+          "description": "Seen - like 's' in 'sun'"
+        },
+        {
+          "id": 2,
+          "arabic": "ش",
+          "english": "sheen",
+          "soundFile": "sheen.mp3",
+          "description": "Sheen - like 'sh' in 'shoe'"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Lesson 7",
+      "arabicLetters": "(ص ض)",
+      "words": [
+        {
+          "id": 1,
+          "arabic": "ص",
+          "english": "sad",
+          "soundFile": "sad.mp3",
+          "description": "Sad - emphatic 's' sound"
+        },
+        {
+          "id": 2,
+          "arabic": "ض",
+          "english": "dad",
+          "soundFile": "dad.mp3",
+          "description": "Dad - emphatic 'd' sound"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Lesson 8",
+      "arabicLetters": "(ط ظ)",
+      "words": [
+        {
+          "id": 1,
+          "arabic": "ط",
+          "english": "ta",
+          "soundFile": "ta_emphatic.mp3",
+          "description": "Ta - emphatic 't' sound"
+        },
+        {
+          "id": 2,
+          "arabic": "ظ",
+          "english": "za",
+          "soundFile": "za.mp3",
+          "description": "Za - emphatic 'z' sound"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Lesson 9",
+      "arabicLetters": "(ع غ)",
+      "words": [
+        {
+          "id": 1,
+          "arabic": "ع",
+          "english": "ayn",
+          "soundFile": "ayn.mp3",
+          "description": "Ayn - guttural sound"
+        },
+        {
+          "id": 2,
+          "arabic": "غ",
+          "english": "ghayn",
+          "soundFile": "ghayn.mp3",
+          "description": "Ghayn - guttural 'gh' sound"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Lesson 10",
+      "arabicLetters": "(ف ق)",
+      "words": [
+        {
+          "id": 1,
+          "arabic": "ف",
+          "english": "fa",
+          "soundFile": "fa.mp3",
+          "description": "Fa - like 'f' in 'fish'"
+        },
+        {
+          "id": 2,
+          "arabic": "ق",
+          "english": "qaf",
+          "soundFile": "qaf.mp3",
+          "description": "Qaf - guttural 'q' sound"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Lesson 11",
+      "arabicLetters": "(ك ل)",
+      "words": [
+        {
+          "id": 1,
+          "arabic": "ك",
+          "english": "kaf",
+          "soundFile": "kaf.mp3",
+          "description": "Kaf - like 'k' in 'key'"
+        },
+        {
+          "id": 2,
+          "arabic": "ل",
+          "english": "lam",
+          "soundFile": "lam.mp3",
+          "description": "Lam - like 'l' in 'love'"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Lesson 12",
+      "arabicLetters": "(م ن)",
+      "words": [
+        {
+          "id": 1,
+          "arabic": "م",
+          "english": "mim",
+          "soundFile": "mim.mp3",
+          "description": "Mim - like 'm' in 'mother'"
+        },
+        {
+          "id": 2,
+          "arabic": "ن",
+          "english": "nun",
+          "soundFile": "nun.mp3",
+          "description": "Nun - like 'n' in 'nose'"
+        }
+      ]
+    }
+  ]
+}
+
+
+

@@ -1,0 +1,140 @@
+{
+  "lessons": [
+    {
+      "id": 1,
+      "title": "Tanween Lesson 1",
+      "words": [
+        {
+          "id": 1,
+          "arabic": "الشَّمْسُ",
+          "english": "ash-shamsu",
+          "soundFile": "ash-shamsu.mp3",
+          "description": "The Sun"
+        },
+        {
+          "id": 2,
+          "arabic": "السَّمَاوَاتِ",
+          "english": "as-samawati",
+          "soundFile": "as-samawati.mp3",
+          "description": "The heavens"
+        },
+        {
+          "id": 3,
+          "arabic": "الصُّدُورَ",
+          "english": "as-sudoor",
+          "soundFile": "as-sudoor.mp3",
+          "description": "The chests (hearts)"
+        },
+        {
+          "id": 4,
+          "arabic": "النَّاسَ",
+          "english": "an-nas",
+          "soundFile": "an-nas.mp3",
+          "description": "The people"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Tanween Lesson 2",
+      "words": [
+        {
+          "id": 1,
+          "arabic": "الْقَمَرُ",
+          "english": "al-qamaru",
+          "soundFile": "al-qamaru.mp3",
+          "description": "The moon"
+        },
+        {
+          "id": 2,
+          "arabic": "الْكِتَابُ",
+          "english": "al-kitab",
+          "soundFile": "al-kitab.mp3",
+          "description": "The book"
+        },
+        {
+          "id": 3,
+          "arabic": "الْبَحْرِ",
+          "english": "al-bahr",
+          "soundFile": "al-bahr.mp3",
+          "description": "The sea"
+        },
+        {
+          "id": 4,
+          "arabic": "الْجِبَالُ",
+          "english": "al-jibal",
+          "soundFile": "al-jibal.mp3",
+          "description": "The mountains"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Tanween Lesson 3",
+      "words": [
+        {
+          "id": 1,
+          "arabic": "الْأَرْضُ",
+          "english": "al-ard",
+          "soundFile": "al-ard.mp3",
+          "description": "The earth"
+        },
+        {
+          "id": 2,
+          "arabic": "الْبُيُوتِ",
+          "english": "al-buyoot",
+          "soundFile": "al-buyoot.mp3",
+          "description": "The houses"
+        },
+        {
+          "id": 3,
+          "arabic": "الْعَيْنُ",
+          "english": "al-ayn",
+          "soundFile": "al-ayn.mp3",
+          "description": "The eye"
+        },
+        {
+          "id": 4,
+          "arabic": "الْقُلُوبِ",
+          "english": "al-quloob",
+          "soundFile": "al-quloob.mp3",
+          "description": "The hearts"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Tanween Lesson 4",
+      "words": [
+        {
+          "id": 1,
+          "arabic": "الزَّهْرَةُ",
+          "english": "az-zahrah",
+          "soundFile": "az-zahrah.mp3",
+          "description": "The flower"
+        },
+        {
+          "id": 2,
+          "arabic": "الطُّيُورُ",
+          "english": "at-tuyoor",
+          "soundFile": "at-tuyoor.mp3",
+          "description": "The birds"
+        },
+        {
+          "id": 3,
+          "arabic": "الْمَاءِ",
+          "english": "al-maa'",
+          "soundFile": "al-maa.mp3",
+          "description": "The water"
+        },
+        {
+          "id": 4,
+          "arabic": "الْحَيَاةُ",
+          "english": "al-hayah",
+          "soundFile": "al-hayah.mp3",
+          "description": "The life"
+        }
+      ]
+    }
+  ]
+}

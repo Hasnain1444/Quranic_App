@@ -1,0 +1,168 @@
+{
+  "lessons": [
+    {
+      "id": 1,
+      "title": "Lesson 1 - Common Quranic Nouns",
+      "words": [
+        {
+          "id": 1,
+          "arabic": "فَرْضٌ",
+          "english": "farḍun",
+          "soundFile": "fardun.mp3",
+          "description": "Obligation / Duty"
+        },
+        {
+          "id": 2,
+          "arabic": "نَفْسُ",
+          "english": "nafsu",
+          "soundFile": "nafsu.mp3",
+          "description": "Soul / Self"
+        },
+        {
+          "id": 3,
+          "arabic": "فِرَاشِ",
+          "english": "firāsh",
+          "soundFile": "firash.mp3",
+          "description": "Bed / Resting place"
+        },
+        {
+          "id": 4,
+          "arabic": "نَصْرُ",
+          "english": "naṣru",
+          "soundFile": "nasru.mp3",
+          "description": "Help / Victory"
+        },
+        {
+          "id": 5,
+          "arabic": "فَتْحُ",
+          "english": "fatḥu",
+          "soundFile": "fathu.mp3",
+          "description": "Opening / Conquest"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Lesson 2 - Abstract & Spiritual Nouns",
+      "words": [
+        {
+          "id": 1,
+          "arabic": "إِيمَانٌ",
+          "english": "īmān",
+          "soundFile": "iman.mp3",
+          "description": "Faith / Belief"
+        },
+        {
+          "id": 2,
+          "arabic": "كُفْرٌ",
+          "english": "kufr",
+          "soundFile": "kufr.mp3",
+          "description": "Disbelief"
+        },
+        {
+          "id": 3,
+          "arabic": "صَبْرٌ",
+          "english": "ṣabr",
+          "soundFile": "sabr.mp3",
+          "description": "Patience"
+        },
+        {
+          "id": 4,
+          "arabic": "عِلْمٌ",
+          "english": "ʿilm",
+          "soundFile": "ilm.mp3",
+          "description": "Knowledge"
+        },
+        {
+          "id": 5,
+          "arabic": "ذِكْرٌ",
+          "english": "dhikr",
+          "soundFile": "dhikr.mp3",
+          "description": "Remembrance"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Lesson 3 - Tangible & Material Nouns",
+      "words": [
+        {
+          "id": 1,
+          "arabic": "كِتَابٌ",
+          "english": "kitāb",
+          "soundFile": "kitab.mp3",
+          "description": "Book / Scripture"
+        },
+        {
+          "id": 2,
+          "arabic": "قَلَمٌ",
+          "english": "qalam",
+          "soundFile": "qalam.mp3",
+          "description": "Pen"
+        },
+        {
+          "id": 3,
+          "arabic": "بَيْتٌ",
+          "english": "bayt",
+          "soundFile": "bayt.mp3",
+          "description": "House"
+        },
+        {
+          "id": 4,
+          "arabic": "مَسْجِدٌ",
+          "english": "masjid",
+          "soundFile": "masjid.mp3",
+          "description": "Mosque"
+        },
+        {
+          "id": 5,
+          "arabic": "مَاءٌ",
+          "english": "māʾ",
+          "soundFile": "maa.mp3",
+          "description": "Water"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Lesson 4 - Nature & Creation Nouns",
+      "words": [
+        {
+          "id": 1,
+          "arabic": "أَرْضٌ",
+          "english": "arḍ",
+          "soundFile": "ard.mp3",
+          "description": "Earth / Land"
+        },
+        {
+          "id": 2,
+          "arabic": "سَمَاءٌ",
+          "english": "samāʾ",
+          "soundFile": "samaa.mp3",
+          "description": "Sky / Heaven"
+        },
+        {
+          "id": 3,
+          "arabic": "جَبَلٌ",
+          "english": "jabal",
+          "soundFile": "jabal.mp3",
+          "description": "Mountain"
+        },
+        {
+          "id": 4,
+          "arabic": "بَحْرٌ",
+          "english": "baḥr",
+          "soundFile": "bahr.mp3",
+          "description": "Sea / Ocean"
+        },
+        {
+          "id": 5,
+          "arabic": "نَهْرٌ",
+          "english": "nahr",
+          "soundFile": "nahr.mp3",
+          "description": "River"
+        }
+      ]
+    }
+  ]
+}

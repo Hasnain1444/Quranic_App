@@ -1,0 +1,72 @@
+{
+  "lessons": [
+    {
+      "id": 1,
+      "title": "Lesson 1",
+      "words": [
+        {
+          "id": 1,
+          "arabic": "هُوَ",
+          "english": "huwa",
+          "soundFile": "huwa.mp3",
+          "description": "He"
+        },
+        {
+          "id": 2,
+          "arabic": "مَعَ",
+          "english": "ma‘a",
+          "soundFile": "maa.mp3",
+          "description": "With"
+        },
+        {
+          "id": 3,
+          "arabic": "لَهُ",
+          "english": "lahu",
+          "soundFile": "lahu.mp3",
+          "description": "For him"
+        },
+        {
+          "id": 4,
+          "arabic": "فِيهِ",
+          "english": "fīhi",
+          "soundFile": "feehi.mp3",
+          "description": "In it"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Lesson 2",
+      "words": [
+        {
+          "id": 1,
+          "arabic": "عَلَى",
+          "english": "ʿalā",
+          "soundFile": "ala.mp3",
+          "description": "On"
+        },
+        {
+          "id": 2,
+          "arabic": "فِي",
+          "english": "fī",
+          "soundFile": "fi.mp3",
+          "description": "In"
+        },
+        {
+          "id": 3,
+          "arabic": "عَنْ",
+          "english": "ʿan",
+          "soundFile": "an.mp3",
+          "description": "About"
+        },
+        {
+          "id": 4,
+          "arabic": "إِلَى",
+          "english": "ilā",
+          "soundFile": "ila.mp3",
+          "description": "To"
+        }
+      ]
+    }
+  ]
+}

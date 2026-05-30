@@ -1,0 +1,168 @@
+{
+  "lessons": [
+    {
+      "id": 1,
+      "title": "Lesson 1 - Common Nouns & Verbs",
+      "words": [
+        {
+          "id": 1,
+          "arabic": "بَابٌ",
+          "english": "bābun",
+          "soundFile": "babun.mp3",
+          "description": "Door"
+        },
+        {
+          "id": 2,
+          "arabic": "نَامَ",
+          "english": "nāma",
+          "soundFile": "nama.mp3",
+          "description": "He slept"
+        },
+        {
+          "id": 3,
+          "arabic": "رَاحَ",
+          "english": "rāḥa",
+          "soundFile": "raha.mp3",
+          "description": "He went / departed"
+        },
+        {
+          "id": 4,
+          "arabic": "جَارُ",
+          "english": "jāru",
+          "soundFile": "jaru.mp3",
+          "description": "Neighbor"
+        },
+        {
+          "id": 5,
+          "arabic": "كِتَابٌ",
+          "english": "kitābun",
+          "soundFile": "kitabun.mp3",
+          "description": "Book"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Lesson 2 - Everyday Actions",
+      "words": [
+        {
+          "id": 1,
+          "arabic": "ذَهَبَ",
+          "english": "dhahaba",
+          "soundFile": "dhahaba.mp3",
+          "description": "He went"
+        },
+        {
+          "id": 2,
+          "arabic": "جَلَسَ",
+          "english": "jalasa",
+          "soundFile": "jalasa.mp3",
+          "description": "He sat"
+        },
+        {
+          "id": 3,
+          "arabic": "قَامَ",
+          "english": "qāma",
+          "soundFile": "qama.mp3",
+          "description": "He stood up"
+        },
+        {
+          "id": 4,
+          "arabic": "أَكَلَ",
+          "english": "akala",
+          "soundFile": "akala.mp3",
+          "description": "He ate"
+        },
+        {
+          "id": 5,
+          "arabic": "شَرِبَ",
+          "english": "shariba",
+          "soundFile": "shariba.mp3",
+          "description": "He drank"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Lesson 3 - Common Objects & People",
+      "words": [
+        {
+          "id": 1,
+          "arabic": "بَيْتٌ",
+          "english": "baytun",
+          "soundFile": "baytun.mp3",
+          "description": "House"
+        },
+        {
+          "id": 2,
+          "arabic": "رَجُلٌ",
+          "english": "rajulun",
+          "soundFile": "rajulun.mp3",
+          "description": "Man"
+        },
+        {
+          "id": 3,
+          "arabic": "اِمْرَأَةٌ",
+          "english": "imra'ah",
+          "soundFile": "imraah.mp3",
+          "description": "Woman"
+        },
+        {
+          "id": 4,
+          "arabic": "طِفْلٌ",
+          "english": "ṭiflun",
+          "soundFile": "tiflun.mp3",
+          "description": "Child"
+        },
+        {
+          "id": 5,
+          "arabic": "مَدْرَسَةٌ",
+          "english": "madrasah",
+          "soundFile": "madrasah.mp3",
+          "description": "School"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Lesson 4 - Movement & Nature",
+      "words": [
+        {
+          "id": 1,
+          "arabic": "رَكِبَ",
+          "english": "rakiba",
+          "soundFile": "rakiba.mp3",
+          "description": "He rode"
+        },
+        {
+          "id": 2,
+          "arabic": "مَشَى",
+          "english": "mashā",
+          "soundFile": "masha.mp3",
+          "description": "He walked"
+        },
+        {
+          "id": 3,
+          "arabic": "طَارَ",
+          "english": "ṭāra",
+          "soundFile": "tara.mp3",
+          "description": "He flew"
+        },
+        {
+          "id": 4,
+          "arabic": "نَهْرٌ",
+          "english": "nahrun",
+          "soundFile": "nahrun.mp3",
+          "description": "River"
+        },
+        {
+          "id": 5,
+          "arabic": "شَجَرَةٌ",
+          "english": "shajarah",
+          "soundFile": "shajarah.mp3",
+          "description": "Tree"
+        }
+      ]
+    }
+  ]
+}
